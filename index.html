@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhandewad Avinash | Tech Student & Builder</title>
+  <meta name="description" content="Portfolio of Dhandewad Avinash – Tech student at NIAT, AI enthusiast, and full-stack developer building innovative solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Global Wave Background Canvas -->
+  <canvas id="bgCanvas"></canvas>
+
+
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">&lt;DA /&gt;</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing...</p>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">&lt;DA /&gt;</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#achievements">Highlights</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#journey" class="mob-link">Journey</a></li>
+      <li><a href="#achievements" class="mob-link">Highlights</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="hero-grid-lines"></div>
+
+    <div class="hero-inner container">
+      <!-- LEFT: Text Content -->
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">
+          <span class="badge-dot"></span> Open to Opportunities
+        </div>
+        <h1 class="hero-name reveal-up">
+          Dhandewad<br /><span class="gradient-text name-shimmer">Avinash</span>
+        </h1>
+        <p class="hero-tagline reveal-up"><span id="typed"></span></p>
+        <p class="hero-sub reveal-up">
+          Student @ <strong>NIAT</strong> &amp; <strong>BITS Pilani</strong> &nbsp;&middot;&nbsp; AI Builder &nbsp;&middot;&nbsp; Problem Solver
+        </p>
+        <div class="hero-buttons reveal-up">
+          <a href="#projects" class="btn btn-primary glow-btn">
+            <i class="fas fa-rocket"></i> View My Work
+          </a>
+          <a href="mailto:dhandewadavinashofficial@gmail.com" class="btn btn-outline">
+            <i class="fas fa-paper-plane"></i> Get In Touch
+          </a>
+        </div>
+        <div class="hero-socials reveal-up">
+          <a href="mailto:dhandewadavinashofficial@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://github.com/Avinash99599" target="_blank" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/dhandewad-avinash/" target="_blank" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://x.com/Avinash1047" target="_blank" class="social-icon" title="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Animated Visual -->
+      <div class="hero-visual reveal-right">
+        <div class="orbit-scene">
+          <div class="deco-ring ring-a"></div>
+          <div class="deco-ring ring-b"></div>
+          <div class="deco-ring ring-c"></div>
+          <div class="orbit-avatar">
+            <img src="avatar.png" alt="Dhandewad Avinash" />
+          </div>
+          <div class="tech-orb orb-1"><i class="fab fa-github"></i></div>
+          <div class="tech-orb orb-2"><i class="fas fa-robot"></i></div>
+          <div class="tech-orb orb-3"><i class="fab fa-js"></i></div>
+          <div class="tech-orb orb-4"><i class="fas fa-database"></i></div>
+          <div class="tech-orb orb-5"><i class="fas fa-brain"></i></div>
+          <div class="tech-orb orb-6"><i class="fas fa-code"></i></div>
+        </div>
+        <div class="hero-stat-card glass-card fc-1">
+          <i class="fas fa-rocket"></i>
+          <div><strong>4+</strong><span>Projects</span></div>
+        </div>
+        <div class="hero-stat-card glass-card fc-2">
+          <i class="fas fa-graduation-cap"></i>
+          <div><strong>NIAT</strong><span>&amp; BITS Pilani</span></div>
+        </div>
+        <div class="hero-stat-card glass-card fc-3">
+          <i class="fas fa-brain"></i>
+          <div><strong>AI</strong><span>Enthusiast</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">Get to know me</p>
+        <h2 class="section-title reveal-up">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-col reveal-left">
+          <div class="avatar-wrapper">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner avatar-photo">
+              <img src="avatar.png" alt="Dhandewad Avinash" class="avatar-img" />
+            </div>
+            <div class="avatar-glow"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card glass-card">
+              <span class="stat-number" data-count="4">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Tech Skills</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Events & Workshops</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text-col reveal-right">
+          <h3 class="about-heading">I build things that <span class="gradient-text">matter</span>.</h3>
+          <p class="about-para">
+            I'm a passionate tech student at <strong>NIAT (NxtWave Institute of Advanced Technologies)</strong>, 
+            focused on building innovative solutions using modern technologies. My journey is driven by curiosity, 
+            a love for solving real-world problems, and a deep interest in AI tools and their applications.
+          </p>
+          <p class="about-para">
+            Whether it's building full-stack web applications, discovering the latest AI integrations, or 
+            collaborating in competitive programming — I thrive in environments that challenge me to grow.
+          </p>
+          <div class="about-tags">
+            <span class="tag"><i class="fas fa-brain"></i> AI Enthusiast</span>
+            <span class="tag"><i class="fas fa-code"></i> Web Developer</span>
+            <span class="tag"><i class="fas fa-puzzle-piece"></i> Problem Solver</span>
+            <span class="tag"><i class="fas fa-users"></i> Community Builder</span>
+            <span class="tag"><i class="fas fa-seedling"></i> Continuous Learner</span>
+          </div>
+          <a href="#contact" class="btn btn-primary mt-2">
+            <i class="fas fa-handshake"></i> Let's Connect
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">What I work with</p>
+        <h2 class="section-title reveal-up">My <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid reveal-up">
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Frontend Dev</h3>
+          <p>HTML, CSS, JavaScript — building responsive, interactive interfaces that feel great.</p>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div>
+        </div>
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><i class="fas fa-server"></i></div>
+          <h3>Backend Basics</h3>
+          <p>REST APIs, Supabase, database integration and building functional backends.</p>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="60"></div></div>
+        </div>
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><i class="fas fa-robot"></i></div>
+          <h3>AI Tools & APIs</h3>
+          <p>Integrating and discovering AI tools to supercharge productivity and user experience.</p>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div>
+        </div>
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><i class="fas fa-lightbulb"></i></div>
+          <h3>Problem Solving</h3>
+          <p>Competitive programming, logical thinking, and breaking down complex problems.</p>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="70"></div></div>
+        </div>
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><i class="fas fa-comments"></i></div>
+          <h3>Communication</h3>
+          <p>Clear communication, networking, leadership sessions, and tech community engagement.</p>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
+        </div>
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Growth Mindset</h3>
+          <p>Continuous learning, adapting to new tools, and always pushing beyond comfort zones.</p>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div>
+        </div>
+      </div>
+      <!-- Tech Logos Marquee -->
+      <div class="marquee-wrap reveal-up">
+        <div class="marquee-track">
+          <span class="marquee-item"><i class="fab fa-html5"></i> HTML5</span>
+          <span class="marquee-item"><i class="fab fa-css3-alt"></i> CSS3</span>
+          <span class="marquee-item"><i class="fab fa-js"></i> JavaScript</span>
+          <span class="marquee-item"><i class="fas fa-database"></i> Supabase</span>
+          <span class="marquee-item"><i class="fab fa-git-alt"></i> Git</span>
+          <span class="marquee-item"><i class="fas fa-robot"></i> AI APIs</span>
+          <span class="marquee-item"><i class="fab fa-github"></i> GitHub</span>
+          <span class="marquee-item"><i class="fas fa-terminal"></i> VS Code</span>
+          <span class="marquee-item"><i class="fab fa-html5"></i> HTML5</span>
+          <span class="marquee-item"><i class="fab fa-css3-alt"></i> CSS3</span>
+          <span class="marquee-item"><i class="fab fa-js"></i> JavaScript</span>
+          <span class="marquee-item"><i class="fas fa-database"></i> Supabase</span>
+          <span class="marquee-item"><i class="fab fa-git-alt"></i> Git</span>
+          <span class="marquee-item"><i class="fas fa-robot"></i> AI APIs</span>
+          <span class="marquee-item"><i class="fab fa-github"></i> GitHub</span>
+          <span class="marquee-item"><i class="fas fa-terminal"></i> VS Code</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">What I've built</p>
+        <h2 class="section-title reveal-up">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid projects-grid-2x2">
+        <!-- AI Plaza - Featured -->
+        <div class="project-card featured-project glass-card reveal-up">
+          <div class="project-featured-badge"><i class="fas fa-star"></i> Featured Project</div>
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fas fa-brain"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Avinash99599" target="_blank" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://ai-plaza.lovable.app/" target="_blank" class="proj-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">AI Plaza</h3>
+          <p class="project-desc">
+            A smart AI tools discovery platform that suggests the right AI tools based on user needs — instantly.
+            Features chatbot assistance, curated tool recommendations, and a clean UX focused on productivity.
+          </p>
+          <ul class="project-features">
+            <li><i class="fas fa-check-circle"></i> Instant AI tool suggestions based on user queries</li>
+            <li><i class="fas fa-check-circle"></i> Built-in chatbot assistance</li>
+            <li><i class="fas fa-check-circle"></i> Full-stack with Supabase backend</li>
+            <li><i class="fas fa-check-circle"></i> Focused on productivity &amp; UX</li>
+          </ul>
+          <div class="project-tags">
+            <span class="ptag">HTML/CSS</span>
+            <span class="ptag">JavaScript</span>
+            <span class="ptag">Supabase</span>
+            <span class="ptag">AI APIs</span>
+            <span class="ptag">Chatbot</span>
+          </div>
+        </div>
+
+        <!-- Gamers Galaxy -->
+        <div class="project-card glass-card reveal-up">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="background: linear-gradient(135deg,#f43f5e,#f97316)">
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Avinash99599" target="_blank" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://gamersgalaxysp.niat.tech/" target="_blank" class="proj-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Gamers Galaxy</h3>
+          <p class="project-desc">
+            A gaming-focused platform designed to engage users with interactive content and a bold UI experience.
+            Delivers a vibrant, community-driven environment for gamers.
+          </p>
+          <ul class="project-features">
+            <li><i class="fas fa-check-circle"></i> Interactive gaming content &amp; discovery</li>
+            <li><i class="fas fa-check-circle"></i> Strong UI/UX with engaging animations</li>
+            <li><i class="fas fa-check-circle"></i> Responsive, mobile-first design</li>
+          </ul>
+          <div class="project-tags">
+            <span class="ptag">HTML/CSS</span>
+            <span class="ptag">JavaScript</span>
+            <span class="ptag">UI/UX</span>
+          </div>
+        </div>
+
+        <!-- SmartKisan AI -->
+        <div class="project-card glass-card reveal-up">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="background: linear-gradient(135deg,#22c55e,#16a34a)">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Avinash99599" target="_blank" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://smart-ai-kisan.lovable.app/" target="_blank" class="proj-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">SmartKisan AI</h3>
+          <p class="project-desc">
+            An AI-powered agriculture solution helping farmers with smart insights, crop guidance, and real-world
+            problem solving — bridging tech and rural impact.
+          </p>
+          <ul class="project-features">
+            <li><i class="fas fa-check-circle"></i> AI-driven farming insights &amp; recommendations</li>
+            <li><i class="fas fa-check-circle"></i> Designed for real-world rural impact</li>
+            <li><i class="fas fa-check-circle"></i> Simple, accessible UI for farmers</li>
+          </ul>
+          <div class="project-tags">
+            <span class="ptag">AI Integration</span>
+            <span class="ptag">JavaScript</span>
+            <span class="ptag">Agriculture</span>
+          </div>
+        </div>
+
+        <!-- Clay & Form -->
+        <div class="project-card glass-card reveal-up">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="background: linear-gradient(135deg,#a855f7,#ec4899)">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Avinash99599" target="_blank" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://whimsical-clay-works.lovable.app/login" target="_blank" class="proj-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Clay &amp; Form</h3>
+          <p class="project-desc">
+            A creative design-focused project highlighting UI/UX skills and visual creativity.
+            Showcases thoughtful layouts, typography, and artistic attention to detail.
+          </p>
+          <ul class="project-features">
+            <li><i class="fas fa-check-circle"></i> Premium UI/UX design execution</li>
+            <li><i class="fas fa-check-circle"></i> Creative visual storytelling</li>
+            <li><i class="fas fa-check-circle"></i> Typography &amp; layout mastery</li>
+          </ul>
+          <div class="project-tags">
+            <span class="ptag">UI/UX</span>
+            <span class="ptag">CSS</span>
+            <span class="ptag">Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey / Timeline Section -->
+  <section id="journey" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">My path</p>
+        <h2 class="section-title reveal-up">The <span class="gradient-text">Journey</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2024 – Present</span>
+            <h3>Student at NIAT</h3>
+            <p>Enrolled at NxtWave Institute of Advanced Technologies — learning industry-relevant tech skills from expert engineers and building real-world projects.</p>
+            <span class="tl-tag"><i class="fas fa-graduation-cap"></i> Education</span>
+          </div>
+        </div>
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2024 – Present</span>
+            <h3>Learning at BITS Pilani</h3>
+            <p>Pursuing advanced learning through BITS Pilani's programs — deepening technical knowledge in computer science, algorithms, and software engineering fundamentals.</p>
+            <span class="tl-tag"><i class="fas fa-university"></i> Education</span>
+          </div>
+        </div>
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2024 – Present</span>
+            <h3>CPC NIAT Member</h3>
+            <p>Active member of the Competitive Programming Club at NIAT — participating in coding challenges, sharpening problem-solving skills and logical thinking.</p>
+            <span class="tl-tag"><i class="fas fa-code"></i> Community</span>
+          </div>
+        </div>
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2025</span>
+            <h3>Built AI Plaza &amp; More</h3>
+            <p>Developed and shipped 4 real-world projects including AI Plaza, SmartKisan AI, Gamers Galaxy, and Clay &amp; Form — from concept to deployment, solving real user problems.</p>
+            <span class="tl-tag"><i class="fas fa-rocket"></i> Projects</span>
+          </div>
+        </div>
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2024 – Present</span>
+            <h3>Tech Events &amp; Leadership</h3>
+            <p>Attended multiple workshops, engineering sessions with industry experts, and leadership programs — expanding my professional network and perspective.</p>
+            <span class="tl-tag"><i class="fas fa-users"></i> Growth</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">What I've accomplished</p>
+        <h2 class="section-title reveal-up">Highlights &amp; <span class="gradient-text">Achievements</span></h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achieve-card glass-card reveal-up">
+          <div class="achieve-icon"><i class="fas fa-brain"></i></div>
+          <h3>AI Plaza Launch</h3>
+          <p>Built and shipped a real-world AI-powered web app from scratch — a fully functional product focused on AI discovery and user experience.</p>
+        </div>
+        <div class="achieve-card glass-card reveal-up">
+          <div class="achieve-icon"><i class="fas fa-microphone-alt"></i></div>
+          <h3>Industry Expert Sessions</h3>
+          <p>Attended leadership and engineering sessions with top industry engineers — gaining insights into real-world tech and career paths.</p>
+        </div>
+        <div class="achieve-card glass-card reveal-up">
+          <div class="achieve-icon"><i class="fas fa-trophy"></i></div>
+          <h3>CPC Active Member</h3>
+          <p>Engaged in competitive programming challenges at NIAT, consistently sharpening algorithmic thinking and problem-solving abilities.</p>
+        </div>
+        <div class="achieve-card glass-card reveal-up">
+          <div class="achieve-icon"><i class="fas fa-network-wired"></i></div>
+          <h3>Tech Community Engagement</h3>
+          <p>Actively participated in innovation events, tech workshops, and networking sessions — building meaningful connections in the tech ecosystem.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal-up">Let's talk</p>
+        <h2 class="section-title reveal-up">Get In <span class="gradient-text">Touch</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="contact-intro">
+            Whether you have an opportunity, a collaboration idea, or just want to say hello — 
+            my inbox is always open. I'm actively looking for exciting opportunities!
+          </p>
+          <div class="contact-links">
+            <a href="mailto:dhandewadavinashofficial@gmail.com" class="contact-link glass-card">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <span class="cl-label">Email</span>
+                <span class="cl-value">dhandewadavinashofficial@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/dhandewad-avinash/" target="_blank" class="contact-link glass-card">
+              <i class="fab fa-linkedin"></i>
+              <div>
+                <span class="cl-label">LinkedIn</span>
+                <span class="cl-value">linkedin.com/in/dhandewad-avinash</span>
+              </div>
+            </a>
+            <a href="https://github.com/Avinash99599" target="_blank" class="contact-link glass-card">
+              <i class="fab fa-github"></i>
+              <div>
+                <span class="cl-label">GitHub</span>
+                <span class="cl-value">github.com/Avinash99599</span>
+              </div>
+            </a>
+            <a href="https://x.com/Avinash1047" target="_blank" class="contact-link glass-card">
+              <i class="fab fa-x-twitter"></i>
+              <div>
+                <span class="cl-label">X / Twitter</span>
+                <span class="cl-value">@Avinash1047</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form glass-card reveal-right" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Hi Avinash, I'd love to connect..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#hero" class="footer-logo">&lt;DA /&gt;</a>
+        <p class="footer-tagline">Designing the Future with Tech</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="mailto:dhandewadavinashofficial@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/Avinash99599" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/dhandewad-avinash/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://x.com/Avinash1047" target="_blank" title="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+      </div>
+      <p class="footer-copy">
+        &copy; 2025 Dhandewad Avinash · Built with <span class="heart">♥</span> and curiosity
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
